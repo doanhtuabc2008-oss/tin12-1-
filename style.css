@@ -1,0 +1,48 @@
+body{
+    background-image: url(imagine/background2.jpg);
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+}
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 20px;
+}
+
+.gallery figure {
+    text-align: center;
+}
+
+.gallery img {
+    width: 100%;     
+    height: auto;
+}
+
+.gallery figcaption {
+    font-size:larger ;
+    margin-top: 8px;
+    color: yellow
+    ;
+}
+.gallery-video {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.gallery-video figure {
+    text-align: center;
+}
+
+.gallery-video video {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.gallery-video figcaption {
+    font-size:larger ;
+    margin-top: 8px;
+    color: yellow;
+}
